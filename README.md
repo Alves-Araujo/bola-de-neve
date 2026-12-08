@@ -1,19 +1,25 @@
 <p align="center">
-  <img src="./assets/banner.svg" width="100%" alt="Bola de Neve" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg">
+    <img src="./assets/banner-light.svg" width="100%" alt="Bola de Neve">
+  </picture>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/TypeScript-0D1117?style=for-the-badge&logo=typescript&logoColor=3178C6" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/React-0D1117?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
-  <img src="https://img.shields.io/badge/Vite-0D1117?style=for-the-badge&logo=vite&logoColor=646CFF" alt="Vite" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-0D1117?style=for-the-badge&logo=tailwindcss&logoColor=06B6D4" alt="Tailwind CSS" />
-  <img src="https://img.shields.io/badge/Framer_Motion-0D1117?style=for-the-badge&logo=framer&logoColor=white" alt="Framer Motion" />
-  <img src="https://img.shields.io/badge/Vitest-0D1117?style=for-the-badge&logo=vitest&logoColor=6E9F18" alt="Vitest" />
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/TypeScript-161B22?style=flat-square&logo=typescript&logoColor=E6EDF3"><img src="https://img.shields.io/badge/TypeScript-EFF2F5?style=flat-square&logo=typescript&logoColor=1F2328" height="22" alt="TypeScript"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/React-161B22?style=flat-square&logo=react&logoColor=E6EDF3"><img src="https://img.shields.io/badge/React-EFF2F5?style=flat-square&logo=react&logoColor=1F2328" height="22" alt="React"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Vite-161B22?style=flat-square&logo=vite&logoColor=E6EDF3"><img src="https://img.shields.io/badge/Vite-EFF2F5?style=flat-square&logo=vite&logoColor=1F2328" height="22" alt="Vite"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Tailwind_CSS-161B22?style=flat-square&logo=tailwindcss&logoColor=E6EDF3"><img src="https://img.shields.io/badge/Tailwind_CSS-EFF2F5?style=flat-square&logo=tailwindcss&logoColor=1F2328" height="22" alt="Tailwind CSS"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Framer_Motion-161B22?style=flat-square&logo=framer&logoColor=E6EDF3"><img src="https://img.shields.io/badge/Framer_Motion-EFF2F5?style=flat-square&logo=framer&logoColor=1F2328" height="22" alt="Framer Motion"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Vitest-161B22?style=flat-square&logo=vitest&logoColor=E6EDF3"><img src="https://img.shields.io/badge/Vitest-EFF2F5?style=flat-square&logo=vitest&logoColor=1F2328" height="22" alt="Vitest"></picture>
 </p>
 
 <p align="center">
   <a href="#como-rodar">
-    <img src="https://img.shields.io/badge/%E2%86%92_Como_rodar-ff3ee0?style=for-the-badge&labelColor=0D1117" alt="Como rodar" />
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/btn-como-rodar-dark.svg">
+      <img src="./assets/btn-como-rodar-light.svg" height="40" alt="Como rodar">
+    </picture>
   </a>
 </p>
 
@@ -89,7 +95,7 @@ e R$ 100 mil), a taxa zero e a meta já atingida.
 ```
 .
 ├── index.html               página base, fontes e tema salvo
-├── assets/banner.svg        banner deste README
+├── assets/banner-*.svg      banner deste README
 ├── public/favicon.svg
 └── src/
     ├── App.tsx              monta a página
